@@ -35,10 +35,10 @@ async-trait = "0.1"
 axum = { version = "0.8", optional = true }
 dashmap = "6"
 hex = "0.4"
-json-rpc-2-backend = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "af8d04dbbaee05fa1514caa07a37808d5973d100", optional = true }
-json-rpc-2-oauth2 = { git = "https://github.com/vsvictor/JSON-RPC-2-OAuth2.git", rev = "00af83d8c72a8f1b8889a5dd359a4f5aea8ac56b", default-features = false, features = ["annotations"] }
-json-rpc-2-runtime = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "af8d04dbbaee05fa1514caa07a37808d5973d100", default-features = false, optional = true }
-json-rpc-2-server = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "af8d04dbbaee05fa1514caa07a37808d5973d100" }
+json-rpc-2-backend = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09", optional = true }
+json-rpc-2-oauth2 = { git = "https://github.com/vsvictor/JSON-RPC-2-OAuth2.git", rev = "a68feec37bfe86aa84844b3eb681ccc6ca214d4c", default-features = false, features = ["annotations"] }
+json-rpc-2-runtime = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09", default-features = false, optional = true }
+json-rpc-2-server = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09" }
 prost = "0.14"
 rand = "0.9"
 redis = { version = "0.32.7", features = ["connection-manager", "tokio-comp"], optional = true }
@@ -53,9 +53,9 @@ tracing = "0.1"
 url = "2"
 
 [dev-dependencies]
-json-rpc-2-oauth2 = { git = "https://github.com/vsvictor/JSON-RPC-2-OAuth2.git", rev = "00af83d8c72a8f1b8889a5dd359a4f5aea8ac56b", default-features = false, features = ["annotations", "sqlite"] }
-json-rpc-2-client = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "af8d04dbbaee05fa1514caa07a37808d5973d100" }
-json-rpc-2-quic = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "af8d04dbbaee05fa1514caa07a37808d5973d100", default-features = false, features = ["quic"] }
+json-rpc-2-oauth2 = { git = "https://github.com/vsvictor/JSON-RPC-2-OAuth2.git", rev = "a68feec37bfe86aa84844b3eb681ccc6ca214d4c", default-features = false, features = ["annotations", "sqlite"] }
+json-rpc-2-client = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09" }
+json-rpc-2-quic = { git = "https://github.com/vsvictor/JSON-RPC-2.git", rev = "eb0afcc5b6789bc60a79405d04d593f486a04c09", default-features = false, features = ["quic"] }
 rcgen = "0.13"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std"] }
 quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
